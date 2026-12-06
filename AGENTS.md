@@ -223,13 +223,13 @@ Comenta en el issue:
 ## 14. Sistema de diseño (resumen)
 
 - **Figma:** <https://www.figma.com/design/UQ1Erl6oUHXB219Y3UKKKe> · detalle en `docs/06-sistema-de-diseno.md`.
-- **Paleta activa:** *Aurora Índigo* (claro). *Bosque Nocturno* es el tema oscuro alternativo, mismo set de tokens.
+- **Paleta activa:** *Bosque Nocturno* (oscuro, por defecto en `:root`). *Aurora Índigo* es el tema claro alternativo (`[data-theme="aurora"]`), mismo set de tokens.
 - **Tokens semánticos** (usa el rol, nunca el HEX): `bg/canvas`, `bg/surface`, `bg/surface-2`, `border/subtle`, `border/strong`, `text/primary`, `text/secondary`, `brand/primary`, `brand/on-primary`, `brand/primary-subtle`, `brand/accent`, `brand/on-accent`, `brand/accent-subtle`, `status/success|warning|danger|info`.
 - **Tipografía:** Plus Jakarta Sans (UI) + JetBrains Mono (código, tiempos, atajos). Escala: Display 40, H1 32, H2 24, H3 18, Body 16, Small 14, Caption 12, Card EN 36.
 - **Espaciado** múltiplos de 4 (4, 8, 12, 16, 24, 32, 48). **Radios:** 8 / 12 / 20 / full.
 - **Componentes base:** Button (Primario, Secundario, Fantasma, Acento), Tag, NavItem, Sidebar, StatCard, Input, ProgressBar, RatingButton. Reutilízalos; si necesitas uno nuevo, créalo en `src/components/ui/` y documéntalo.
 - **Escritorio** 1440 × 900 como referencia; mínimo 1280 px de ancho. Sin diseño móvil.
-- **Accesibilidad:** contraste AA verificado para todas las combinaciones de la paleta; el coral (`brand/accent`) solo como fondo con texto `brand/on-accent`, nunca como color de texto sobre blanco.
+- **Accesibilidad:** contraste AA verificado para todas las combinaciones de la paleta; sobre `brand/primary` y `brand/accent` el texto siempre es `brand/on-primary` / `brand/on-accent`; en el tema claro, el coral nunca se usa como color de texto sobre blanco.
 
 ## 15. Seguridad y privacidad
 
@@ -250,3 +250,4 @@ Comenta en el issue:
 | Versión | Fecha | Cambio |
 |---|---|---|
 | 1.0 | 2026-12-06 | Versión inicial: reglas de oro, RN, flujo, autonomía, DoR/DoD, estándares, escalamiento, diseño. |
+| 1.1 | 2026-12-06 | El PO elige Bosque Nocturno como paleta principal (ADR-0002). |

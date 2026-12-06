@@ -29,7 +29,7 @@
 
 | | |
 |---|---|
-| **01 · Login**<br>![Login](assets/figma/01-login.png) | **02 · Inicio**<br>Ver [en Figma](https://www.figma.com/design/UQ1Erl6oUHXB219Y3UKKKe?node-id=5-55) (captura pendiente de exportar) |
+| **01 · Login**<br>![Login](assets/figma/01-login.png) | **02 · Inicio**<br>![Inicio](assets/figma/02-inicio.png) |
 | **03 · Sesión diaria**<br>![Sesión diaria](assets/figma/03-sesion-diaria.png) | **04 · Repaso FSRS**<br>![Repaso](assets/figma/04-repaso-fsrs.png) |
 | **05 · Escucha y dictado**<br>![Dictado](assets/figma/05-escucha-dictado.png) | **06 · Pronunciación**<br>![Pronunciación](assets/figma/06-pronunciacion.png) |
 | **07 · Roleplay y Corrector L1**<br>![Roleplay](assets/figma/07-roleplay-corrector.png) | **08 · Progreso**<br>![Progreso](assets/figma/08-progreso.png) |
@@ -49,9 +49,50 @@
 
 Se diseñaron dos paletas completas con los mismos **roles semánticos**, de modo que cambiar de una a otra es solo cambiar el valor de las variables.
 
+> **Decisión del PO (2026-12-06):** la paleta principal es **Bosque Nocturno (tema oscuro)**. Aurora Índigo queda como tema claro alternativo. Las 8 pantallas de Figma usan Bosque Nocturno. Ver [ADR-0002](adr/0002-sistema-de-diseno-bosque-nocturno.md).
+
 ![Paletas](assets/figma/ds-paletas.png)
 
-### Paleta 1 · **Aurora Índigo** (elegida, tema claro)
+### Paleta principal · **Bosque Nocturno** (elegida, tema oscuro)
+
+Verde bosque casi negro con menta luminosa para la acción y ámbar para logros. Inspirada en estudiar de noche después de un capítulo de la serie: **calma, bajo brillo y foco**. Es el tema por defecto de la app.
+
+| Token | HEX | Rol |
+|---|---|---|
+| `bg/canvas` | `#0E1513` | Fondo |
+| `bg/surface` | `#16211E` | Tarjetas |
+| `bg/surface-2` | `#1F2D29` | Filas y bloques secundarios |
+| `border/subtle` | `#2C3D38` | Divisores |
+| `border/strong` | `#5A6E67` | Bordes de controles (≥ 3:1) |
+| `text/primary` | `#E8F1EE` | Texto principal |
+| `text/secondary` | `#9FB3AC` | Texto de apoyo |
+| `brand/primary` | `#3DDC97` | Acción principal, foco, activo |
+| `brand/on-primary` | `#0E1513` | Texto sobre menta |
+| `brand/primary-subtle` | `#17352A` | Fondo de activo |
+| `brand/accent` | `#FFB547` | Logros, CTA de práctica |
+| `brand/on-accent` | `#0E1513` | Texto sobre ámbar |
+| `brand/accent-subtle` | `#3A2E17` | Consejos y notas |
+| `status/success` | `#4ADE80` | Acierto |
+| `status/warning` | `#FFB547` | Aviso |
+| `status/danger` | `#FF7B7B` | Error |
+| `status/info` | `#6CB6FF` | Información |
+
+| Combinación | Ratio | Resultado |
+|---|---|---|
+| `text/primary` sobre `bg/canvas` | 16.07:1 | AAA |
+| `text/primary` sobre `bg/surface-2` | 12.45:1 | AAA |
+| `text/secondary` sobre `bg/surface` | 7.49:1 | AAA |
+| `text/secondary` sobre `bg/surface-2` | 6.49:1 | AA |
+| `brand/primary` sobre `bg/surface` | 9.35:1 | AAA |
+| `brand/on-primary` sobre `brand/primary` | 10.47:1 | AAA |
+| `brand/primary` sobre `brand/primary-subtle` | 7.52:1 | AAA |
+| `brand/accent` sobre `bg/surface` | 9.41:1 | AAA |
+| `status/success` sobre `bg/surface` | 9.49:1 | AAA |
+| `status/danger` sobre `bg/surface` | 6.59:1 | AA |
+| `status/info` sobre `bg/surface` | 7.69:1 | AAA |
+| `border/strong` sobre `bg/surface` | 3.04:1 | AA (≥ 3:1) |
+
+### Paleta alternativa · **Aurora Índigo** (tema claro)
 
 Índigo profundo para la acción y el foco, coral cálido para logros y práctica activa, neutros con un leve tinte azul que descansan la vista en sesiones largas. Transmite **concentración y calidez** a la vez, y el índigo es el color que más contraste ofrece sobre blanco sin volverse agresivo.
 
@@ -94,48 +135,9 @@ Se diseñaron dos paletas completas con los mismos **roles semánticos**, de mod
 | `status/info` sobre `bg/surface` | 5.93:1 | AA |
 | `border/strong` sobre `bg/surface` (componente UI) | 3.15:1 | AA (≥ 3:1) |
 
-> ⚠️ Blanco sobre coral da solo 2.57:1: **nunca** poner texto blanco sobre `brand/accent`. Usar siempre `brand/on-accent`.
+> ⚠️ Blanco sobre coral da solo 2.57:1: **nunca** poner texto blanco sobre `brand/accent`. Usar siempre `brand/on-accent`. En Bosque Nocturno pasa lo mismo con menta y ámbar: el texto sobre ellos es siempre `brand/on-primary` / `brand/on-accent` (oscuro).
 
-### Paleta 2 · **Bosque Nocturno** (alternativa, tema oscuro)
-
-Verde bosque casi negro con menta luminosa para la acción y ámbar para logros. Inspirada en estudiar de noche después de un capítulo de la serie: **calma, bajo brillo y foco**. Es la base del futuro modo oscuro.
-
-| Token | HEX | Rol |
-|---|---|---|
-| `bg/canvas` | `#0E1513` | Fondo |
-| `bg/surface` | `#16211E` | Tarjetas |
-| `bg/surface-2` | `#1F2D29` | Filas y bloques secundarios |
-| `border/subtle` | `#2C3D38` | Divisores |
-| `border/strong` | `#5A6E67` | Bordes de controles (≥ 3:1) |
-| `text/primary` | `#E8F1EE` | Texto principal |
-| `text/secondary` | `#9FB3AC` | Texto de apoyo |
-| `brand/primary` | `#3DDC97` | Acción principal, foco, activo |
-| `brand/on-primary` | `#0E1513` | Texto sobre menta |
-| `brand/primary-subtle` | `#17352A` | Fondo de activo |
-| `brand/accent` | `#FFB547` | Logros, CTA de práctica |
-| `brand/on-accent` | `#0E1513` | Texto sobre ámbar |
-| `brand/accent-subtle` | `#3A2E17` | Consejos y notas |
-| `status/success` | `#4ADE80` | Acierto |
-| `status/warning` | `#FFB547` | Aviso |
-| `status/danger` | `#FF7B7B` | Error |
-| `status/info` | `#6CB6FF` | Información |
-
-| Combinación | Ratio | Resultado |
-|---|---|---|
-| `text/primary` sobre `bg/canvas` | 16.07:1 | AAA |
-| `text/primary` sobre `bg/surface-2` | 12.45:1 | AAA |
-| `text/secondary` sobre `bg/surface` | 7.49:1 | AAA |
-| `text/secondary` sobre `bg/surface-2` | 6.49:1 | AA |
-| `brand/primary` sobre `bg/surface` | 9.35:1 | AAA |
-| `brand/on-primary` sobre `brand/primary` | 10.47:1 | AAA |
-| `brand/primary` sobre `brand/primary-subtle` | 7.52:1 | AAA |
-| `brand/accent` sobre `bg/surface` | 9.41:1 | AAA |
-| `status/success` sobre `bg/surface` | 9.49:1 | AAA |
-| `status/danger` sobre `bg/surface` | 6.59:1 | AA |
-| `status/info` sobre `bg/surface` | 7.69:1 | AAA |
-| `border/strong` sobre `bg/surface` | 3.04:1 | AA (≥ 3:1) |
-
-> Los ratios se calcularon con la fórmula de luminancia relativa de WCAG 2.x. En Figma, cada paleta es una colección de variables (`Color · Aurora Índigo (elegida)` y `Color · Bosque Nocturno (alternativa)`) con los mismos nombres de token.
+> Los ratios se calcularon con la fórmula de luminancia relativa de WCAG 2.x. En Figma, cada paleta es una colección de variables (`Color · Bosque Nocturno (principal)` y `Color · Aurora Índigo (alternativa)`) con los mismos nombres de token.
 
 ## 4. Tipografía
 
@@ -188,7 +190,6 @@ Verde bosque casi negro con menta luminosa para la acción y ámbar para logros.
 ### Tokens como variables CSS (`frontend/src/styles/tokens.css`)
 
 ```css
-:root,
 [data-theme="aurora"] {
   --bg-canvas: #F6F7FB;
   --bg-surface: #FFFFFF;
@@ -209,6 +210,7 @@ Verde bosque casi negro con menta luminosa para la acción y ámbar para logros.
   --status-info: #0369A1;
 }
 
+:root,
 [data-theme="bosque"] {
   --bg-canvas: #0E1513;
   --bg-surface: #16211E;
@@ -277,3 +279,4 @@ Las fuentes se sirven **localmente** (paquetes `@fontsource/plus-jakarta-sans` y
 - Cambios de diseño: primero en Figma (página 01 o 02), luego issue `area:frontend` con el enlace al frame y la actualización de este documento y de `tokens.css` en el mismo PR.
 - Un componente nuevo se crea en Figma como componente con propiedades y en `src/components/ui/` con historia de uso; se documenta en la tabla de la sección 6.
 - Las capturas de `docs/assets/figma/` se regeneran al cerrar cada versión.
+- En Figma, las pantallas están enlazadas a la colección `Color · Bosque Nocturno (principal)`; para ver el tema claro basta con copiar los valores de la colección alternativa.
