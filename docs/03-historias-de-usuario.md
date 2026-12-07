@@ -38,21 +38,21 @@ v1.0.0       HU-M0-05      | HU-M1-01..02   | HU-M7-01..03                      
 
 ## 3. Resumen del backlog
 
-| Épica | Historias | Puntos | Versión | Issue épica |
+| Épica | Historias | Puntos | Versión | Issues (épica · historias) |
 |---|---|---|---|---|
-| F · Fundación técnica | 5 | 18 | v0.1.0 | #1-#8 |
-| M0 · Cuentas y perfil | 5 | 15 | v0.2.0 / v1.0.0 | #9 |
-| M2 · Repaso FSRS | 5 | 26 | v0.2.0 | #10-#12 |
-| SD · Sesión diaria | 4 | 16 | v0.2.0 | #13 |
-| M9 · Progreso | 4 | 13 | v0.2.0 | #14 |
-| M4 · Escucha y dictado | 3 | 16 | v0.3.0 | #15, #16 |
-| M5 · Pronunciación | 2 | 10 | v0.3.0 | #17 |
-| LV · Lectura en voz alta | 1 | 5 | v0.3.0 | #18 |
-| M6 · Corrector L1 | 3 | 18 | v0.4.0 | #19 |
-| M8 · Gramática a demanda | 1 | 5 | v0.4.0 | #20 |
-| M3 · Biblioteca y cobertura | 3 | 15 | v0.4.0 | #21 |
-| M7 · Roleplay | 3 | 18 | v1.0.0 | #22 |
-| M1 · Diagnóstico | 2 | 8 | v1.0.0 | #23 |
+| F · Fundación técnica | 5 | 18 | v0.1.0 | #1, #2-#6 (sin épica) |
+| M0 · Cuentas y perfil | 5 | 15 | v0.2.0 / v1.0.0 | #9 · #29-#33 |
+| M2 · Repaso FSRS | 5 | 26 | v0.2.0 | #10 · #11, #12, #34-#36 |
+| SD · Sesión diaria | 4 | 16 | v0.2.0 | #13 · #37-#40 |
+| M9 · Progreso | 4 | 13 | v0.2.0 | #14 · #41-#44 |
+| M4 · Escucha y dictado | 3 | 16 | v0.3.0 | #16 · #15, #45, #46 |
+| M5 · Pronunciación | 2 | 10 | v0.3.0 | #17 · #47, #48 |
+| LV · Lectura en voz alta | 1 | 5 | v0.3.0 | #18 · #49 |
+| M6 · Corrector L1 | 3 | 18 | v0.4.0 | #19 · #50-#52 (+ #8 catálogo L1) |
+| M8 · Gramática a demanda | 1 | 5 | v0.4.0 | #20 · #53 |
+| M3 · Biblioteca y cobertura | 3 | 15 | v0.4.0 | #21 · #54-#56 |
+| M7 · Roleplay | 3 | 18 | v1.0.0 | #22 · #57-#59 |
+| M1 · Diagnóstico | 2 | 8 | v1.0.0 | #23 · #60, #61 |
 | **Total** | **41** | **183** | | |
 
 ---
@@ -139,7 +139,7 @@ Escenario: GPU visible
 
 ### HU-M0-01 · Crear cuenta
 **Como** visitante **quiero** registrarme con correo y contraseña **para** guardar mi progreso en mi propia cuenta.
-- **Puntos:** 3 · **Prioridad:** M · **Issue:** #9 · **CU:** CU-01 · **Pantalla:** 01 · Login
+- **Puntos:** 3 · **Prioridad:** M · **Issue:** #29 (épica #9) · **CU:** CU-01 · **Pantalla:** 01 · Login
 
 ```gherkin
 Escenario: Registro válido
@@ -160,7 +160,7 @@ Escenario: Contraseña corta
 
 ### HU-M0-02 · Iniciar sesión
 **Como** estudiante **quiero** iniciar sesión **para** seguir con mi racha y mis tarjetas.
-- **Puntos:** 3 · **Prioridad:** M · **CU:** CU-02 · **Pantalla:** 01 · Login
+- **Puntos:** 3 · **Prioridad:** M · **Issue:** #30 (épica #9) · **CU:** CU-02 · **Pantalla:** 01 · Login
 
 ```gherkin
 Escenario: Credenciales correctas
@@ -175,7 +175,7 @@ Escenario: Fuerza bruta
 
 ### HU-M0-03 · Aislamiento de datos
 **Como** estudiante **quiero** que nadie más vea mis datos **para** usar la app con confianza aunque otra persona use el mismo PC.
-- **Puntos:** 3 · **Prioridad:** M · **Reglas:** RN-09
+- **Puntos:** 3 · **Prioridad:** M · **Issue:** #31 (épica #9) · **Reglas:** RN-09
 
 ```gherkin
 Escenario: Acceso a recurso ajeno
@@ -190,7 +190,7 @@ Escenario: Listados filtrados
 
 ### HU-M0-04 · Configurar mi plan diario
 **Como** estudiante **quiero** indicar mi nivel, objetivo, minutos diarios y la serie que veo **para** que la sesión se adapte a mí.
-- **Puntos:** 3 · **Prioridad:** M · **CU:** CU-03 · **Pantalla:** 02 · Inicio ("Ajustar plan")
+- **Puntos:** 3 · **Prioridad:** M · **Issue:** #32 (épica #9) · **CU:** CU-03 · **Pantalla:** 02 · Inicio ("Ajustar plan")
 
 ```gherkin
 Escenario: Plan por defecto
@@ -206,7 +206,7 @@ Escenario: Cambiar minutos
 
 ### HU-M0-05 · Exportar y eliminar mis datos
 **Como** estudiante **quiero** exportar o borrar todos mis datos **para** tener control total sobre ellos.
-- **Puntos:** 3 · **Prioridad:** C · **CU:** CU-18 · **Versión:** v1.0.0
+- **Puntos:** 3 · **Prioridad:** C · **Issue:** #33 (épica #9) · **CU:** CU-18 · **Versión:** v1.0.0
 
 ```gherkin
 Escenario: Exportar
@@ -225,7 +225,7 @@ Escenario: Eliminar con confirmación
 
 ### HU-M2-01 · Repasar una tarjeta
 **Como** estudiante **quiero** ver una frase en inglés con su audio, recordar su significado y calificarme **para** fijar vocabulario en contexto.
-- **Puntos:** 8 · **Prioridad:** M · **Issue:** #10 · **CU:** CU-06 · **Pantalla:** 04 · Repaso FSRS
+- **Puntos:** 8 · **Prioridad:** M · **Issue:** #34 (épica #10) · **CU:** CU-06 · **Pantalla:** 04 · Repaso FSRS
 
 ```gherkin
 Escenario: Ciclo completo de una tarjeta
@@ -244,7 +244,7 @@ Escenario: Intervalos visibles
 
 ### HU-M2-02 · Tope diario de minutos
 **Como** estudiante **quiero** que el repaso no pase de mi tope diario **para** no abandonar por saturación.
-- **Puntos:** 5 · **Prioridad:** M · **Reglas:** RN-01
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #35 (épica #10) · **Reglas:** RN-01
 
 ```gherkin
 Escenario: Ajuste automático de nuevas
@@ -261,7 +261,7 @@ Escenario: Vencidas superan el tope
 
 ### HU-M2-03 · Mazo inicial de 1000 frases
 **Como** estudiante A1-A2 **quiero** empezar con un mazo de frases de las 1000 palabras más frecuentes **para** no tener que crear tarjetas desde cero.
-- **Puntos:** 5 · **Prioridad:** M · **Issue:** #11
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #11 (épica #10)
 
 ```gherkin
 Escenario: Semilla cargada
@@ -272,7 +272,7 @@ Escenario: Semilla cargada
 
 ### HU-M2-04 · Audio de tarjetas con Piper
 **Como** estudiante **quiero** escuchar cada tarjeta con acento americano **para** entrenar el oído desde el primer día.
-- **Puntos:** 5 · **Prioridad:** M · **Issue:** #12 · **Reglas:** RN-10
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #12 (épica #10) · **Reglas:** RN-10
 
 ```gherkin
 Escenario: Generación y caché
@@ -288,7 +288,7 @@ Escenario: Piper no disponible
 
 ### HU-M2-05 · Atajos de teclado en el repaso
 **Como** estudiante **quiero** repasar solo con el teclado **para** ir más rápido y sin ratón.
-- **Puntos:** 3 · **Prioridad:** S · **Pantalla:** 04 · Repaso FSRS
+- **Puntos:** 3 · **Prioridad:** S · **Issue:** #36 (épica #10) · **Pantalla:** 04 · Repaso FSRS
 
 ```gherkin
 Escenario: Atajos
@@ -303,7 +303,7 @@ Escenario: Atajos
 
 ### HU-SD-01 · Empezar la sesión de hoy
 **Como** estudiante **quiero** un botón que arme mi sesión del día **para** no perder tiempo decidiendo qué estudiar.
-- **Puntos:** 5 · **Prioridad:** M · **Issue:** #13 · **CU:** CU-05 · **Pantallas:** 02 · Inicio, 03 · Sesión diaria
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #37 (épica #13) · **CU:** CU-05 · **Pantallas:** 02 · Inicio, 03 · Sesión diaria
 
 ```gherkin
 Escenario: Sesión armada
@@ -315,7 +315,7 @@ Escenario: Sesión armada
 
 ### HU-SD-02 · Pausar y retomar
 **Como** estudiante **quiero** pausar la sesión y retomarla luego **para** adaptarme a interrupciones sin perder tiempo registrado.
-- **Puntos:** 5 · **Prioridad:** M · **Reglas:** RN-14
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #38 (épica #13) · **Reglas:** RN-14
 
 ```gherkin
 Escenario: Retomar tras cerrar el navegador
@@ -330,7 +330,7 @@ Escenario: Inactividad
 
 ### HU-SD-03 · Tiempo por módulo
 **Como** estudiante **quiero** ver cuánto tiempo llevo en cada bloque **para** saber en qué invertí mi práctica.
-- **Puntos:** 3 · **Prioridad:** S
+- **Puntos:** 3 · **Prioridad:** S · **Issue:** #39 (épica #13)
 
 ```gherkin
 Escenario: Registro por bloque
@@ -340,7 +340,7 @@ Escenario: Registro por bloque
 
 ### HU-SD-04 · Saltar un bloque
 **Como** estudiante **quiero** saltar un bloque cuando no puedo hacerlo (p. ej. sin micrófono) **para** completar el resto de la sesión.
-- **Puntos:** 3 · **Prioridad:** S
+- **Puntos:** 3 · **Prioridad:** S · **Issue:** #40 (épica #13)
 
 ```gherkin
 Escenario: Saltar
@@ -355,7 +355,7 @@ Escenario: Saltar
 
 ### HU-M9-01 · Ver mis horas reales
 **Como** estudiante **quiero** ver mis horas acumuladas hacia 250 h **para** medir mi avance con un número honesto.
-- **Puntos:** 3 · **Prioridad:** M · **Issue:** #14 · **CU:** CU-16 · **Pantallas:** 02 · Inicio, 08 · Progreso
+- **Puntos:** 3 · **Prioridad:** M · **Issue:** #41 (épica #14) · **CU:** CU-16 · **Pantallas:** 02 · Inicio, 08 · Progreso
 
 ```gherkin
 Escenario: Horas cuadran
@@ -367,7 +367,7 @@ Escenario: Horas cuadran
 
 ### HU-M9-02 · Panel de progreso
 **Como** estudiante **quiero** ver horas por semana, tiempo por habilidad, vocabulario y errores superados **para** ajustar mi plan.
-- **Puntos:** 5 · **Prioridad:** S · **Pantalla:** 08 · Progreso
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #42 (épica #14) · **Pantalla:** 08 · Progreso
 
 ```gherkin
 Escenario: Gráfico semanal
@@ -381,7 +381,7 @@ Escenario: Exportar CSV
 
 ### HU-M9-03 · Registrar inmersión
 **Como** estudiante **quiero** registrar el tiempo que veo mi serie en inglés **para** que cuente en mi progreso.
-- **Puntos:** 2 · **Prioridad:** S · **CU:** CU-15
+- **Puntos:** 2 · **Prioridad:** S · **Issue:** #43 (épica #14) · **CU:** CU-15
 
 ```gherkin
 Escenario: Registro rápido
@@ -391,7 +391,7 @@ Escenario: Registro rápido
 
 ### HU-M9-04 · Aviso de racha
 **Como** estudiante **quiero** un aviso si no he practicado hoy **para** no fallar dos días seguidos.
-- **Puntos:** 3 · **Prioridad:** S · **CU:** CU-17 · **Reglas:** RN-08
+- **Puntos:** 3 · **Prioridad:** S · **Issue:** #44 (épica #14) · **CU:** CU-17 · **Reglas:** RN-08
 
 ```gherkin
 Escenario: Aviso del día
@@ -410,7 +410,7 @@ Escenario: Segundo día
 
 ### HU-M4-01 · Transcribir voz localmente
 **Como** sistema **quiero** transcribir audio del navegador con faster-whisper **para** evaluar lo que dice el estudiante.
-- **Puntos:** 5 · **Prioridad:** M · **Issue:** #15 · **RNF:** RNF-01
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #15 (épica #16) · **RNF:** RNF-01
 
 ```gherkin
 Escenario: Rendimiento
@@ -421,7 +421,7 @@ Escenario: Rendimiento
 
 ### HU-M4-02 · Dictado frase a frase
 **Como** estudiante **quiero** escuchar una frase, escribirla y ver qué palabras fallé **para** entrenar mi oído con contenido real.
-- **Puntos:** 8 · **Prioridad:** M · **Issue:** #16 · **CU:** CU-07 · **Pantalla:** 05 · Escucha y dictado
+- **Puntos:** 8 · **Prioridad:** M · **Issue:** #45 (épica #16) · **CU:** CU-07 · **Pantalla:** 05 · Escucha y dictado
 
 ```gherkin
 Escenario: Comparación
@@ -441,7 +441,7 @@ Escenario: Velocidad
 
 ### HU-M4-03 · Enviar fallos al repaso
 **Como** estudiante **quiero** mandar la frase fallada al repaso **para** volver a practicarla con FSRS.
-- **Puntos:** 3 · **Prioridad:** S
+- **Puntos:** 3 · **Prioridad:** S · **Issue:** #46 (épica #16)
 
 ```gherkin
 Escenario: Crear tarjeta desde dictado
@@ -455,7 +455,7 @@ Escenario: Crear tarjeta desde dictado
 
 ### HU-M5-01 · Practicar un par mínimo
 **Como** estudiante **quiero** practicar pares como ship / sheep y saber si me entienden **para** corregir los sonidos que confundo.
-- **Puntos:** 5 · **Prioridad:** S · **Issue:** #17 · **CU:** CU-08 · **Pantalla:** 06 · Pronunciación
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #47 (épica #17) · **CU:** CU-08 · **Pantalla:** 06 · Pronunciación
 
 ```gherkin
 Escenario: Acierto
@@ -474,7 +474,7 @@ Escenario: Sin voz
 
 ### HU-M5-02 · Mis sonidos difíciles
 **Como** estudiante **quiero** ver mi porcentaje por sonido **para** practicar primero lo más débil.
-- **Puntos:** 5 · **Prioridad:** S
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #48 (épica #17)
 
 ```gherkin
 Escenario: Priorización
@@ -489,7 +489,7 @@ Escenario: Priorización
 
 ### HU-LV-01 · Shadowing con comparación
 **Como** estudiante **quiero** leer en voz alta junto al audio y ver las diferencias **para** mejorar fluidez y pronunciación.
-- **Puntos:** 5 · **Prioridad:** S · **Issue:** #18 · **CU:** CU-09
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #49 (épica #18) · **CU:** CU-09
 
 ```gherkin
 Escenario: Comparación lado a lado
@@ -508,7 +508,7 @@ Escenario: Borrar grabación
 
 ### HU-M6-01 · Corregir un texto
 **Como** estudiante **quiero** que la app corrija lo que escribo indicando el tipo de error **para** entender por qué me equivoco.
-- **Puntos:** 8 · **Prioridad:** M · **Issue:** #19 · **CU:** CU-10 · **Pantalla:** 07 · Roleplay y Corrector
+- **Puntos:** 8 · **Prioridad:** M · **Issue:** #50 (épica #19) · **CU:** CU-10 · **Pantalla:** 07 · Roleplay y Corrector
 
 ```gherkin
 Escenario: Error del catálogo
@@ -526,7 +526,7 @@ Escenario: Texto correcto
 
 ### HU-M6-02 · Evaluación del corrector
 **Como** dueño del producto **quiero** un conjunto de 20 frases con errores conocidos **para** medir la calidad del corrector antes de cada release.
-- **Puntos:** 5 · **Prioridad:** M · **Reglas:** puerta de la fase 3
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #51 (épica #19) · **Reglas:** puerta de la fase 3
 
 ```gherkin
 Escenario: Umbral de calidad
@@ -538,7 +538,7 @@ Escenario: Umbral de calidad
 
 ### HU-M6-03 · Enviar correcciones al repaso
 **Como** estudiante **quiero** enviar las frases corregidas al repaso **para** automatizar la forma correcta.
-- **Puntos:** 5 · **Prioridad:** S
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #52 (épica #19)
 
 ```gherkin
 Escenario: Envío múltiple
@@ -554,7 +554,7 @@ Escenario: Envío múltiple
 
 ### HU-M8-01 · Explicación al tercer error
 **Como** estudiante **quiero** recibir una explicación breve cuando repito el mismo tipo de error **para** aprender la regla solo cuando la necesito.
-- **Puntos:** 5 · **Prioridad:** C · **Issue:** #20 · **CU:** CU-12 · **Reglas:** RN-05
+- **Puntos:** 5 · **Prioridad:** C · **Issue:** #53 (épica #20) · **CU:** CU-12 · **Reglas:** RN-05
 
 ```gherkin
 Escenario: Activación
@@ -573,7 +573,7 @@ Escenario: Descartar
 
 ### HU-M3-01 · Cargar subtítulos
 **Como** estudiante **quiero** cargar el `.srt` de un episodio que veo **para** practicar con mi propio contenido.
-- **Puntos:** 5 · **Prioridad:** S · **Issue:** #21 · **CU:** CU-13
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #54 (épica #21) · **CU:** CU-13
 
 ```gherkin
 Escenario: Carga válida
@@ -587,7 +587,7 @@ Escenario: Archivo grande
 
 ### HU-M3-02 · Calcular cobertura
 **Como** estudiante **quiero** saber qué porcentaje de palabras conozco de un contenido **para** elegir material que entienda.
-- **Puntos:** 5 · **Prioridad:** S · **Reglas:** RN-03
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #55 (épica #21) · **Reglas:** RN-03
 
 ```gherkin
 Esquema del escenario: Clasificación
@@ -602,7 +602,7 @@ Esquema del escenario: Clasificación
 
 ### HU-M3-03 · Minar frases de un episodio
 **Como** estudiante **quiero** convertir en tarjetas las frases que no entendí de mi serie **para** que ver TV también sea práctica.
-- **Puntos:** 5 · **Prioridad:** S · **CU:** CU-14 · **Pantalla:** 02 · Inicio (tarjeta "Tu serie")
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #56 (épica #21) · **CU:** CU-14 · **Pantalla:** 02 · Inicio (tarjeta "Tu serie")
 
 ```gherkin
 Escenario: Minado
@@ -617,7 +617,7 @@ Escenario: Minado
 
 ### HU-M7-01 · Conversar en un escenario
 **Como** estudiante **quiero** practicar conversaciones de trabajo (daily, entrevista, code review) **para** perder el miedo a hablar.
-- **Puntos:** 8 · **Prioridad:** S · **Issue:** #22 · **CU:** CU-11 · **Pantalla:** 07 · Roleplay y Corrector
+- **Puntos:** 8 · **Prioridad:** S · **Issue:** #57 (épica #22) · **CU:** CU-11 · **Pantalla:** 07 · Roleplay y Corrector
 
 ```gherkin
 Escenario: Daily stand-up
@@ -630,7 +630,7 @@ Escenario: Daily stand-up
 
 ### HU-M7-02 · Correcciones al final
 **Como** estudiante **quiero** ver las correcciones solo al terminar **para** mantener la fluidez durante la conversación.
-- **Puntos:** 5 · **Prioridad:** M · **Reglas:** RN-04
+- **Puntos:** 5 · **Prioridad:** M · **Issue:** #58 (épica #22) · **Reglas:** RN-04
 
 ```gherkin
 Escenario: Panel final
@@ -641,7 +641,7 @@ Escenario: Panel final
 
 ### HU-M7-03 · Vocabulario a mi nivel
 **Como** estudiante A2 **quiero** que el tutor use palabras de mi nivel **para** entenderlo sin traducir.
-- **Puntos:** 5 · **Prioridad:** S
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #59 (épica #22)
 
 ```gherkin
 Escenario: Restricción de nivel
@@ -657,7 +657,7 @@ Escenario: Restricción de nivel
 
 ### HU-M1-01 · Test de vocabulario
 **Como** estudiante nuevo **quiero** un test rápido de vocabulario **para** empezar en el nivel correcto.
-- **Puntos:** 5 · **Prioridad:** S · **Issue:** #23 · **CU:** CU-04
+- **Puntos:** 5 · **Prioridad:** S · **Issue:** #60 (épica #23) · **CU:** CU-04
 
 ```gherkin
 Escenario: Estimación
@@ -671,7 +671,7 @@ Escenario: Sobreestimación
 
 ### HU-M1-02 · Recordatorio trimestral
 **Como** estudiante **quiero** que la app me recuerde repetir el diagnóstico y hacer el EF SET cada 3 meses **para** comparar mi avance.
-- **Puntos:** 3 · **Prioridad:** C
+- **Puntos:** 3 · **Prioridad:** C · **Issue:** #61 (épica #23)
 
 ```gherkin
 Escenario: Recordatorio
